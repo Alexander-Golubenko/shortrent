@@ -1,0 +1,327 @@
+# ShortRent Project .dockerignore
+
+# =============================================================================
+# GIT & VERSION CONTROL
+# =============================================================================
+.git
+.gitignore
+.gitattributes
+
+# =============================================================================
+# PYTHON SPECIFIC
+# =============================================================================
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.coverage
+.pytest_cache/
+cover/
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# =============================================================================
+# NODE.JS / FRONTEND SPECIFIC
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variable files
+.env
+.env.development
+.env.test
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+out
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+storybook-static
+
+# Temporary folders
+tmp/
+temp/
+
+# =============================================================================
+# DJANGO SPECIFIC
+# =============================================================================
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Static files (обычно собираются в контейнере)
+staticfiles/
+static_collected/
+
+# Media files (обычно монтируются как volume)
+# media/
+uploads/
+
+# Django migrations (опционально - зависит от стратегии развертывания)
+# */migrations/*.py
+# */migrations/__pycache__/
+
+# =============================================================================
+# DATABASE FILES
+# =============================================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# DEVELOPMENT FILES
+# =============================================================================
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =============================================================================
+# PROJECT SPECIFIC FILES
+# =============================================================================
+# Documentation build
+docs/build/
+docs/_build/
+
+# Backup files
+*.bak
+*.backup
+
+# Log files
+*.log
+logs/
+
+# Configuration files (содержащие секреты)
+.env.local
+.env.development
+.env.test
+.env.production
+secrets.json
+config.json
+
+# =============================================================================
+# DOCKER RELATED
+# =============================================================================
+# Docker files (не нужны внутри образа)
+docker-compose*.yml
+Dockerfile*
+.dockerignore
+
+# =============================================================================
+# CI/CD & DEPLOYMENT
+# =============================================================================
+# CI/CD files
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Deployment scripts
+# deploy/
+deployment/
+scripts/deploy*
+
+# =============================================================================
+# TEMPORARY & CACHE FILES
+# =============================================================================
+# General temporary files
+*.tmp
+*.temp
+*~
+
+# Cache directories
+.cache/
+cache/
+
+# =============================================================================
+# ARCHIVE & BACKUP FILES
+# =============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# =============================================================================
+# PROJECT UTILITY FILES (НЕ НУЖНЫ В ПРОДАКШЕНЕ)
+# =============================================================================
+# Парсинг и утилиты для разработки
+parsing_*.py
+project_flat_dump.py
+project_frontend.py
+
+# Файлы для анализа
+*.analysis
+*.dump
+
+# README и документация (опционально)
+# README.md
+docs/
+*.md
+screenshots/
+*.png
+*.jpg
+
+# Тестовые данные
+test_data/
+fixtures/test_*
+
+# Презентации
+presentations/
+*.pptx
+*.pdf
+
+# =============================================================================
+# OPTIONAL EXCLUDES (раскомментируйте если нужно)
+# =============================================================================
+# Если используете отдельный контейнер для фронтенда
+# frontend/
+
+# Если хотите исключить все тесты
+# tests/
+# **/test_*.py
+# **/*_test.py
+
+# Локальные настройки разработки
+# local_settings/
